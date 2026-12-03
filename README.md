@@ -2,6 +2,6 @@
 
 Members
 - Canete, Nhich Kale D.
-- Castillo, Nelo A.
+- Castle, Onel A.
 - Clacio, Denmark Lee U.
-- Galicia, Kielvj Jerbi G.
+- Galicia, Kiel Jerbi G.
