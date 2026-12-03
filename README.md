@@ -1,3 +1,4 @@
 # AppDevFinalProject
 
-Hello
+Members
+- Canete, Nhich Kale D.
