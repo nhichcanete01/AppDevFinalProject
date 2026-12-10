@@ -3,6 +3,8 @@ export const plants = [
   { id: 1, name: "Monstera", location: "Living Room", daysSinceWater: 6, every: 7, sunlight: "Indirect" },
   { id: 2, name: "Snake Plant", location: "Bedroom", daysSinceWater: 10, every: 14, sunlight: "Low" },
   { id: 3, name: "Peace Lily", location: "Bathroom", daysSinceWater: 4, every: 4, sunlight: "Low" },
+  { id: 4, name: "Fiddle Leaf Fig", location: "Living Room", daysSinceWater: 8, every: 7, sunlight: "Bright" },
+  { id: 5, name: "Pothos", location: "Kitchen", daysSinceWater: 3, every: 7, sunlight: "Indirect" },
 ];
 
 
