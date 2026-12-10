@@ -1,0 +1,19 @@
+// Part E: PlantPal Group App Data (5 plant objects)
+export const plants = [
+  { id: 1, name: "Monstera", location: "Living Room", daysSinceWater: 6, every: 7, sunlight: "Indirect" },
+];
+
+// Question 1 (map): What are the care status labels for each plant in the app?
+const careLabels = plants.map(
+  (plant) => `${plant.name} (${plant.location}) — ${plant.daysSinceWater}/${plant.every} days since water`
+);
+console.log("1. Plant Care Labels:", careLabels);
+
+// Question 2 (filter): Which plants are overdue or due for watering today?
+const plantsToWater = plants.filter((plant) => plant.daysSinceWater >= plant.every);
+console.log("2. Plants Due for Watering Today:", plantsToWater);
+
+// Question 3 (reduce): What is the average watering interval (in days) across all our plants?
+const totalIntervalDays = plants.reduce((sum, plant) => sum + plant.every, 0);
+const avgInterval = (totalIntervalDays / plants.length).toFixed(1);
+console.log(`3. Average Watering Schedule: Every ${avgInterval} days`);
